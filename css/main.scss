@@ -1,7 +1,18 @@
 ---
 ---
 
+// Override Bootstrap defaults to improve text contrast.
+$navbar-default-link-color: #595959;
+$link-color: #006b95;
+$link-hover-color: #004d6b;
+
 @import "bootstrap";
+
+// Keep links in body text identifiable without relying on color.
+p a,
+.text-center a {
+  text-decoration: underline;
+}
 
 body {
   padding-top: 70px;
