@@ -4,7 +4,7 @@ category: student
 title: Rajarshi Haldar
 image: rajarshi_haldar.jpg
 role: Ph.D. Candidate
-interest: "Natural Language Generation and Evaluation"
+interest: "Natural Language Generation and Evaluation. **He is on the job market!**"
 netid: rhaldar2
 social:
     # twitter: https://x.com/

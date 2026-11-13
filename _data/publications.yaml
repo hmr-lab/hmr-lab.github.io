@@ -7,6 +7,36 @@
   #   issued:
   #     date-parts:
   #     - - 2025
+- year: 2027
+  pub_list:
+  - title: 'LLM Judges Can Encode More About Summary Quality Than Their Scores Report'
+    container-title: EACL 2027 Findings
+    author:
+    - given:  Rajarshi
+      family: Haldar
+    - given:  Ikhyun
+      family: Cho
+    - given:  Sewoong
+      family: Lee
+    - given:  Julia
+      family: Hockenmaier
+    link: 
+    issued:
+      date-parts:
+      - - 2027
+  - title: 'Why Raw Sparse Autoencoder Activations Can Be Misleading in LLM Few-Shot Prompting'
+    container-title: EACL 2027 Findings
+    author:
+    - given:  Ikhyun
+      family: Cho
+    - given:  Sewoong
+      family: Lee
+    - given:  Julia
+      family: Hockenmaier
+    link: 
+    issued:
+      date-parts:
+      - - 2027
 - year: 2026
   pub_list:
   - title: 'Analyzing Multilingual Parametric Knowledge Retrieval with Sparse Autoencoders'
