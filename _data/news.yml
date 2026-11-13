@@ -5,10 +5,10 @@
   content: Congratulations to our team members (Ikhyun, Rajarshi, Sewoong) for being accepted to EACL 2027!
 
 - date: 11/3/2026
-  title: "Congratulations to Dr. [Rajarshi Haldar](https://rajarshihaldar.com/) for successfully defending his PhD thesis!"
+  title: "Congratulations to Dr. <a href='https://rajarshihaldar.com/'>Rajarshi Haldar</a> for successfully defending his PhD thesis!"
   tags:
     - misc
-  content: 'He is on the job market with strong publication history in rigorous evaluation, so please reach out to him! Thesis title: *Structure, Semantics, and Scores: Representation and Evaluation in Language Models for Code and Natural Language.*'
+  content: 'He is on the job market with strong publication history in rigorous evaluation, so please reach out to him! Thesis title: <i>Structure, Semantics, and Scores: Representation and Evaluation in Language Models for Code and Natural Language.</i'
 
 - date: 09/08/2026
   title: "1 paper accepted to AACL 2026 (1 Findings)"
