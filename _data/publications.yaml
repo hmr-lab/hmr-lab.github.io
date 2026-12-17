@@ -9,6 +9,29 @@
   #     - - 2025
 - year: 2027
   pub_list:
+  - title: 'FinancialAuditBench: Benchmark Construction under Differential Privacy Using Real-World Priors'
+    container-title: ICLR 2027
+    author:
+    - given:  Jerry
+      family: Huang
+    - given:  Sarvesh
+      family: Babu
+    - given:  Matt
+      family: van Buren
+    - given: Alexander
+      family: Wang
+    - given: Pranav
+      family: Pillai
+    - given: Arush
+      family: Jain
+    - given: James P.
+      family: Burton
+    - given:  Julia
+      family: Hockenmaier
+    link: https://arxiv.org/abs/2609.32835v1
+    issued:
+      date-parts:
+      - - 2027
   - title: 'LLM Judges Can Encode More About Summary Quality Than Their Scores Report'
     container-title: EACL 2027 Findings
     author:
